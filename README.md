@@ -1,4 +1,4 @@
-# Javascript Introduktion - Data typer og Operators
+# Javascript Introduktion - Events og Variabler
 
 Du skal i denne opgave bygge en simpel valuta omregner ud fra det udleverede datasæt.
 Din opgave bliver at bygge funktionaliteten gennem disse små øvelser.
